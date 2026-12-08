@@ -1,0 +1,798 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>plump丰满_丰满女性健康美学_丰盈曲线生活方式</title>
+<meta name="description" content="plump丰满专注女性丰盈曲线美学，从饮食营养、力量训练到穿搭表达，提供自然健康的身形管理方法与生活灵感，陪伴每一位女性拥抱丰盈之美。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#8f3f6e;
+  --brand-dark:#6b2c52;
+  --brand-soft:#f6e7f0;
+  --accent:#c9779e;
+  --ink:#241a26;
+  --ink-soft:#5a4a5c;
+  --line:#e6d6e2;
+  --bg:#fdf9fc;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(107,44,82,.10);
+  --maxw:1140px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.container{width:min(92%,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(253,249,252,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;letter-spacing:.03em;color:var(--brand-dark)}
+.brand:hover{text-decoration:none}
+.brand .dot{width:14px;height:14px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--brand));box-shadow:0 0 0 4px var(--brand-soft)}
+nav.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main-nav a{padding:.4rem .7rem;border-radius:99px;font-size:.95rem;color:var(--ink-soft);transition:.2s}
+nav.main-nav a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;color:var(--brand-dark);cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-soft)}
+@media(max-width:860px){
+  .nav-toggle{display:inline-block}
+  nav.main-nav{display:none;width:100%}
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.15rem;padding:.6rem 0 .4rem}
+  nav.main-nav a{display:block;padding:.65rem .8rem;background:var(--brand-soft);margin-bottom:.35rem}
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#fbeef6 0%,#f4e2ee 45%,#efe6f7 100%);
+}
+.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;padding:4rem 0 3.5rem}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;margin:.4rem 0 1rem;color:var(--brand-dark)}
+.hero h1 span{background:linear-gradient(transparent 62%,#f3c2dc 62%);padding:0 .1em}
+.hero .kicker{display:inline-block;background:var(--brand);color:#fff;font-size:.82rem;letter-spacing:.14em;padding:.28rem .8rem;border-radius:99px}
+.hero p.lead{font-size:1.06rem;color:var(--ink-soft);max-width:34rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{display:inline-block;padding:.72rem 1.5rem;border-radius:99px;font-weight:600;border:1px solid transparent;transition:.22s;cursor:pointer;font-size:.97rem}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{position:relative;border-radius:26px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-figure img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;right:1rem;bottom:1rem;background:rgba(255,255,255,.94);
+  border-radius:14px;padding:.7rem 1rem;font-size:.85rem;color:var(--brand-dark);
+  box-shadow:0 6px 18px rgba(36,26,38,.16);max-width:70%;
+}
+@media(max-width:860px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 2.8rem;gap:1.8rem}
+  .hero-figure{order:-1}
+  .hero-figure img{aspect-ratio:16/11}
+}
+
+/* Section base */
+section{padding:4rem 0}
+section.alt{background:#fff}
+.sec-head{max-width:46rem;margin-bottom:2.4rem}
+.sec-head .eyebrow{color:var(--brand);font-weight:700;font-size:.85rem;letter-spacing:.18em;text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:.4rem 0 .7rem;color:var(--brand-dark);line-height:1.3}
+.sec-head p{color:var(--ink-soft);margin:0}
+
+/* Feature cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+@media(max-width:900px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.grid-3,.grid-2{grid-template-columns:1fr}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--accent)}
+.card h3{margin:.2rem 0 .5rem;font-size:1.12rem;color:var(--brand-dark)}
+.card p{margin:0;color:var(--ink-soft);font-size:.96rem}
+.card .icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:1.25rem;margin-bottom:.9rem;font-weight:700;
+}
+
+/* About */
+.about-inner{display:grid;grid-template-columns:.95fr 1.05fr;gap:2.6rem;align-items:center}
+.about-inner img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+@media(max-width:860px){.about-inner{grid-template-columns:1fr}}
+.checklist{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.checklist li{position:relative;padding-left:1.9rem;color:var(--ink-soft)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:.05rem;width:1.3rem;height:1.3rem;
+  background:var(--brand);color:#fff;border-radius:50%;font-size:.75rem;
+  display:grid;place-items:center;font-weight:700;
+}
+
+/* Filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem}
+.filter-tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:99px;cursor:pointer;font-size:.9rem;transition:.2s;
+}
+.tag-btn:hover{border-color:var(--accent);color:var(--brand-dark)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{position:relative;min-width:220px;flex:1;max-width:320px}
+.search-box input{
+  width:100%;padding:.55rem .9rem .55rem 2.3rem;border-radius:99px;
+  border:1px solid var(--line);background:#fff;font-size:.92rem;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--accent);outline-offset:1px}
+.search-box .mag{position:absolute;left:.85rem;top:50%;transform:translateY(-50%);color:var(--ink-soft);font-size:.95rem}
+.empty-tip{display:none;padding:1rem 0;color:var(--ink-soft);font-size:.95rem}
+.empty-tip.show{display:block}
+
+/* Story cards */
+.story{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.story:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.story img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.story-body{padding:1.3rem 1.4rem 1.5rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.story-body .meta{font-size:.8rem;color:var(--brand);letter-spacing:.08em;font-weight:700}
+.story-body h3{margin:0;font-size:1.1rem;color:var(--brand-dark);line-height:1.45}
+.story-body p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.story-foot{margin-top:auto;display:flex;gap:.6rem;align-items:center;padding-top:.7rem}
+.chip{font-size:.78rem;background:var(--brand-soft);color:var(--brand-dark);padding:.18rem .6rem;border-radius:99px}
+
+/* Interactive article */
+.article-block{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.8rem 1.9rem;box-shadow:0 4px 14px rgba(36,26,38,.04)}
+.article-block h3{margin-top:0;color:var(--brand-dark)}
+.article-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);border-radius:99px;padding:.45rem 1rem;font-size:.9rem;cursor:pointer;transition:.2s;
+}
+.act-btn:hover{border-color:var(--accent);color:var(--brand-dark)}
+.act-btn.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.act-btn.on:hover{background:var(--brand-dark);color:#fff}
+.comment-panel{display:none;margin-top:1.1rem;border-top:1px dashed var(--line);padding-top:1rem}
+.comment-panel.open{display:block}
+.comment-item{background:var(--bg);border-radius:12px;padding:.8rem 1rem;margin-bottom:.6rem;font-size:.92rem;color:var(--ink-soft)}
+.comment-item b{color:var(--brand-dark)}
+.comment-form{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.6rem}
+.comment-form input{flex:1;min-width:160px;padding:.55rem .85rem;border:1px solid var(--line);border-radius:99px;font-size:.92rem}
+.comment-form button{white-space:nowrap}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.3rem;
+  font-size:1rem;font-weight:600;color:var(--brand-dark);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .chev{transition:transform .25s;color:var(--accent);font-size:1.1rem}
+.faq-item.open .chev{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);font-size:.96rem}
+.faq-a > div{padding:0 1.3rem 1.15rem}
+.faq-item.open .faq-a{max-height:400px}
+
+/* Quote band */
+.band{background:linear-gradient(135deg,var(--brand-dark),var(--brand));color:#fff;border-radius:24px;padding:2.6rem 2rem;display:grid;grid-template-columns:1fr auto;gap:1.6rem;align-items:center}
+.band h2{color:#fff;margin:0 0 .5rem;font-size:clamp(1.35rem,2.6vw,1.8rem)}
+.band p{margin:0;color:#f4dfec}
+.band .btn-ghost{background:#fff;color:var(--brand-dark)}
+@media(max-width:720px){.band{grid-template-columns:1fr;padding:2rem 1.4rem}}
+
+/* Subscribe */
+.subscribe-form{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.subscribe-form input{flex:1;min-width:200px;padding:.7rem 1rem;border-radius:99px;border:1px solid var(--line);font-size:.95rem}
+.form-msg{font-size:.9rem;margin-top:.6rem;color:var(--brand);min-height:1.3rem}
+
+/* Footer */
+footer.site-footer{background:#2c1b27;color:#e9d9e3;padding:3.4rem 0 1.4rem;margin-top:2rem}
+footer.site-footer a{color:#f0d6e4}
+footer.site-footer a:hover{color:#fff}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+@media(max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:540px){.footer-grid{grid-template-columns:1fr}}
+.footer-grid h4{color:#fff;font-size:.98rem;margin:0 0 .8rem;letter-spacing:.05em}
+.footer-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.92rem}
+.footer-grid p{font-size:.92rem;color:#cbb3c2;margin:.4rem 0}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2.2rem;padding-top:1.1rem;font-size:.83rem;color:#b79cab;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast & top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.4rem;border-radius:99px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  display:none;place-items:center;box-shadow:var(--shadow);z-index:120;
+}
+#toTop.show{display:grid}
+#toTop:hover{background:var(--brand-dark)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="#top"><span class="dot" aria-hidden="true"></span>plump丰满</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#philosophy">丰盈理念</a></li>
+        <li><a href="#nutrition">营养方案</a></li>
+        <li><a href="#training">力量训练</a></li>
+        <li><a href="#stories">真实故事</a></li>
+        <li><a href="#style">丰盈穿搭</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <span class="kicker">丰盈 · 自然 · 自信</span>
+        <h1 id="heroTitle">plump丰满：让<span>丰盈曲线</span>成为身体最舒展的表达</h1>
+        <p class="lead">plump丰满相信，丰盈不是需要被修正的形态，而是一种被认真照料后的自然结果。我们用营养、力量与审美三条线索，陪你把身体的丰盈感养成一种稳定的底气。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#nutrition">开始丰盈计划</a>
+          <a class="btn btn-ghost" href="#stories">看见真实改变</a>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=900&q=70" alt="阳光下伸展身体的女性，展现自然丰盈的健康体态" loading="eager" width="900" height="1125">
+        <figcaption class="hero-badge">丰盈体态来自长期规律饮食与力量训练，而非短期节食。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- PHILOSOPHY -->
+  <section id="philosophy" aria-labelledby="philosophyTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">Our Philosophy</div>
+        <h2 id="philosophyTitle">丰盈理念：先接纳，再塑造</h2>
+        <p>丰满的曲线从来不是单一标准，它由肌肉的支撑、脂肪的分布、皮肤的质感共同构成。plump丰满把"丰盈"理解为一种有支撑力的柔软，这需要方法，也需要耐心。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">01</div>
+          <h3>丰盈不等于增重</h3>
+          <p>真正好看的丰盈感来自肌肉量与适度脂肪的平衡。盲目增重容易让曲线松散，规律的力量刺激才能让臀腿与肩背呈现紧实的弧度。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">02</div>
+          <h3>营养是曲线原料</h3>
+          <p>优质蛋白、健康脂肪与足量碳水共同参与身体构建。plump丰满建议以每日每公斤体重1.2至1.6克蛋白为起点，配合稳定热量盈余。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">03</div>
+          <h3>审美由自己定义</h3>
+          <p>丰盈之美不该被单一尺码框定。比起追求某种模板，我们更在意你能否在镜子前感到舒展，并愿意长期照料自己的身体。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT / NUTRITION -->
+  <section id="nutrition" class="alt" aria-labelledby="nutritionTitle">
+    <div class="container">
+      <div class="about-inner">
+        <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=900&q=70" alt="摆放在木桌上的丰盈营养餐，包含牛油果、坚果与全谷物" loading="lazy" width="900" height="720">
+        <div>
+          <div class="sec-head" style="margin-bottom:1rem">
+            <div class="eyebrow">Nutrition Plan</div>
+            <h2 id="nutritionTitle">丰盈营养：把每一餐吃成曲线的建材</h2>
+          </div>
+          <p style="color:var(--ink-soft)">plump丰满的营养方案强调"稳定"二字。与其在节食与放纵之间反复摆动，不如建立一个可持续的热量区间，让身体有余力去合成肌肉、维持皮肤的饱满度。</p>
+          <ul class="checklist">
+            <li>早餐保证25克以上蛋白质，为一天的合成代谢打下基础。</li>
+            <li>每餐搭配一掌心优质脂肪，如坚果、牛油果、深海鱼。</li>
+            <li>训练后一小时内补充碳水与蛋白，帮助肌纤维修复。</li>
+            <li>每日饮水不少于体重公斤数乘以35毫升，维持代谢顺畅。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRAINING STORIES with filter -->
+  <section id="training" aria-labelledby="trainingTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">Training &amp; Stories</div>
+        <h2 id="trainingTitle">力量训练与丰盈故事</h2>
+        <p>下面的内容围绕臀腿、肩背与核心展开，按主题筛选或直接搜索，找到与你当下状态最贴近的那一篇。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="filter-tags" role="group" aria-label="主题筛选">
+          <button class="tag-btn active" data-filter="all">全部</button>
+          <button class="tag-btn" data-filter="臀腿">臀腿</button>
+          <button class="tag-btn" data-filter="肩背">肩背</button>
+          <button class="tag-btn" data-filter="核心">核心</button>
+          <button class="tag-btn" data-filter="饮食">饮食</button>
+        </div>
+        <div class="search-box">
+          <span class="mag" aria-hidden="true">⌕</span>
+          <input type="search" id="storySearch" placeholder="搜索丰盈训练与故事…" aria-label="搜索丰盈训练与故事">
+        </div>
+      </div>
+
+      <div class="grid-3" id="storyGrid">
+        <article class="story" data-tags="臀腿">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=70" alt="女性在健身房完成臀桥训练，塑造丰盈臀腿线条" loading="lazy" width="800" height="500">
+          <div class="story-body">
+            <div class="meta">臀腿 · 12周记录</div>
+            <h3>从扁平到丰盈：臀桥与硬拉的12周</h3>
+            <p>每周三次臀腿训练，以臀桥、罗马尼亚硬拉和分腿蹲为主，配合每日300千卡盈余，第十二周臀围增加4.6厘米，腰围几乎不变。</p>
+            <div class="story-foot"><span class="chip">力量训练</span><span class="chip">臀腿</span></div>
+          </div>
+        </article>
+        <article class="story" data-tags="肩背">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=70" alt="女性进行哑铃划船练习，塑造丰盈肩背轮廓" loading="lazy" width="800" height="500">
+          <div class="story-body">
+            <div class="meta">肩背 · 体态调整</div>
+            <h3>肩背打开之后，丰盈感才立得住</h3>
+            <p>很多人的丰盈只停留在腰部以下，其实肩背打开后，整体比例会更流畅。推荐面拉、单臂划船与俯身飞鸟的轻重量高次数组合。</p>
+            <div class="story-foot"><span class="chip">体态</span><span class="chip">肩背</span></div>
+          </div>
+        </article>
+        <article class="story" data-tags="饮食">
+          <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=800&q=70" alt="色彩丰富的丰盈饮食餐盘，包含蛋白质与新鲜蔬菜" loading="lazy" width="800" height="500">
+          <div class="story-body">
+            <div class="meta">饮食 · 一日示范</div>
+            <h3>一顿丰盈午餐该长什么样</h3>
+            <p>150克香煎鸡腿肉、一碗杂粮饭、半颗牛油果与一大份绿叶菜。热量约620千卡，蛋白质42克，脂肪24克，足够支撑下午的训练。</p>
+            <div class="story-foot"><span class="chip">营养</span><span class="chip">饮食</span></div>
+          </div>
+        </article>
+        <article class="story" data-tags="核心">
+          <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=70" alt="女子在瑜伽垫上练习核心稳定动作，保持丰盈体态" loading="lazy" width="800" height="500">
+          <div class="story-body">
+            <div class="meta">核心 · 稳定基础</div>
+            <h3>核心稳了，丰盈的曲线才不会松</h3>
+            <p>死虫式、侧桥与鸟狗式构成的核心循环，每周两到三次，每次十二分钟。它不直接制造曲线，却让每个大重量动作更安全有效。</p>
+            <div class="story-foot"><span class="chip">核心</span><span class="chip">稳定</span></div>
+          </div>
+        </article>
+        <article class="story" data-tags="臀腿 饮食">
+          <img src="https://images.unsplash.com/photo-1518310383802-640c2de311b2?auto=format&fit=crop&w=800&q=70" alt="女性在户外台阶完成弓步蹲训练，强化丰盈臀腿" loading="lazy" width="800" height="500">
+          <div class="story-body">
+            <div class="meta">臀腿 · 户外方案</div>
+            <h3>没有器械时，台阶就是最好的丰盈工具</h3>
+            <p>台阶踏步、保加利亚分腿蹲与单腿臀桥，利用自重与角度变化即可完成一次有效刺激，适合旅行或居家时保持训练连续性。</p>
+            <div class="story-foot"><span class="chip">居家</span><span class="chip">臀腿</span></div>
+          </div>
+        </article>
+        <article class="story" data-tags="肩背 核心">
+          <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=70" alt="女性在窗边做拉伸，放松肩背与核心肌群" loading="lazy" width="800" height="500">
+          <div class="story-body">
+            <div class="meta">恢复 · 拉伸放松</div>
+            <h3>训练之外，丰盈还需要一点松弛感</h3>
+            <p>每次训练后十分钟的胸椎旋转、髋屈肌拉伸与呼吸练习，能减少代偿带来的僵硬，让丰盈的线条在放松中显得更自然。</p>
+            <div class="story-foot"><span class="chip">恢复</span><span class="chip">拉伸</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的内容，换个关键词试试，例如"臀腿""饮食"。</p>
+    </div>
+  </section>
+
+  <!-- STORIES / INTERACTIVE ARTICLE -->
+  <section id="stories" class="alt" aria-labelledby="storiesTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">Real Voices</div>
+        <h2 id="storiesTitle">真实故事：丰盈是一种被照料出来的自信</h2>
+        <p>她们不是天生就拥有理想曲线，而是在一次次训练与一餐餐饭里，慢慢把身体的丰盈感养了出来。</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="article-block">
+          <h3>林知夏：从怕穿紧身衣到爱上自己的曲线</h3>
+          <p style="color:var(--ink-soft)">三年前的我只敢穿宽松卫衣，因为我以为丰盈就是"胖"的委婉说法。后来我开始记录每天的训练与饮食，才发现身体是有回应的：臀腿有了支撑，肩背挺直了，整个人看上去更饱满也更有精神。现在我最喜欢的是一件修身的针织裙，它让我看见自己认真生活的痕迹。</p>
+          <div class="article-actions">
+            <button class="act-btn" id="likeBtn" aria-pressed="false"><span aria-hidden="true">♡</span> 点赞 <span id="likeCount">128</span></button>
+            <button class="act-btn" id="favBtn" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            <button class="act-btn" id="copyBtn">⧉ 复制链接</button>
+            <button class="act-btn" id="commentToggle" aria-expanded="false" aria-controls="commentPanel">💬 评论</button>
+          </div>
+          <div class="comment-panel" id="commentPanel">
+            <div class="comment-item"><b>小满</b>：看到你的记录特别受鼓舞，我刚开始第三周，臀腿酸得很有成就感。</div>
+            <div class="comment-item"><b>阿棠</b>：请问你的蛋白摄入是怎么安排的？我总觉得吃不够。</div>
+            <form class="comment-form" id="commentForm">
+              <input type="text" id="commentInput" placeholder="写下你的丰盈心得…" aria-label="评论内容" maxlength="80">
+              <button class="btn btn-primary" type="submit">发布</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="article-block">
+          <h3>苏黎：产后如何重新找回丰盈的体态</h3>
+          <p style="color:var(--ink-soft)">产后我没有急着减重，而是先修复核心与盆底，再用六周时间恢复基础力量。真正让我惊喜的是，当核心稳定之后，臀腿的训练效果明显变好，曲线也比孕前更饱满。plump丰满给我的最大启发是：丰盈不是回到过去，而是在新的身体状态里找到属于自己的比例。</p>
+          <div class="article-actions">
+            <button class="act-btn" id="likeBtn2" aria-pressed="false"><span aria-hidden="true">♡</span> 点赞 <span id="likeCount2">96</span></button>
+            <button class="act-btn" id="favBtn2" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            <button class="act-btn" id="shareBtn">↗ 分享</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="band" style="margin-top:2.4rem">
+        <div>
+          <h2>把你的丰盈故事写下来</h2>
+          <p>无论你正处在丰盈计划的第几天，记录本身就是一种照料。欢迎投稿，我们会在征得同意后整理发布。</p>
+        </div>
+        <a class="btn btn-ghost" href="#subscribe">我要投稿</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- STYLE -->
+  <section id="style" aria-labelledby="styleTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">Style Notes</div>
+        <h2 id="styleTitle">丰盈穿搭：让曲线被看见，也被尊重</h2>
+        <p>丰盈的体态需要合适的剪裁来呼应。与其用宽松掩盖，不如用结构与材质把曲线梳理得更有层次。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">A</div>
+          <h3>上紧下松的平衡</h3>
+          <p>修身针织上衣搭配直筒或微阔长裤，既突出丰盈的上半身，又让下半身线条保持利落，视觉重心更稳定。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">B</div>
+          <h3>面料决定质感</h3>
+          <p>有弹性的罗纹、垂坠的醋酸与挺括的牛仔都能很好地承接丰盈曲线，避免过薄或过硬的材质造成尴尬堆叠。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">C</div>
+          <h3>腰线是丰盈的锚点</h3>
+          <p>无论裙装还是裤装，找到真正落在自然腰位置的腰线，能让丰盈的比例被清晰地读出来，而不是被吞没。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">FAQ</div>
+        <h2 id="faqTitle">关于丰盈的常见疑问</h2>
+        <p>我们整理了读者最常问的问题，希望能在你开始之前，先把顾虑放下一些。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">丰盈训练会不会让整个人变壮？<span class="chev" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><div>女性因激素水平限制，很难在常规训练量下练出夸张的肌肉体积。丰盈训练的核心是中等重量与稳定频率，更多带来的是线条支撑与紧实感，而不是变壮。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">每天要吃多少蛋白质才算够？<span class="chev" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><div>以体重每公斤1.2至1.6克为宜，分三到四餐摄入，每餐25至35克。若当天训练强度较大，可适当靠近上限，并保证碳水充足以支持恢复。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有健身房条件也能练习吗？<span class="chev" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><div>可以。自重臀桥、单腿蹲、台阶踏步与弹力带划船都能在家完成。关键是保持每周两到三次的规律性，并逐步增加难度而非一味增加次数。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">多久能看到丰盈的变化？<span class="chev" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><div>多数人在持续训练与合理饮食的第八到第十二周开始感受到明显变化。前四周更多是力量与动作质量的提升，请给身体足够的适应时间。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">丰盈和减脂可以同时进行吗？<span class="chev" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><div>可以，但需要更精细的安排。建议保持小幅热量缺口、提高蛋白比例并维持力量训练强度，让身体优先保留肌肉，从而维持曲线的丰盈感。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBSCRIBE -->
+  <section id="subscribe" aria-labelledby="subscribeTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">Stay Plump</div>
+        <h2 id="subscribeTitle">订阅丰盈周记</h2>
+        <p>每周一封，包含一份训练安排、一份餐单思路与一个真实故事。不制造焦虑，只提供可执行的方法。</p>
+      </div>
+      <form class="subscribe-form" id="subscribeForm" novalidate>
+        <input type="email" id="subEmail" placeholder="输入你的邮箱，例如 you@example.com" aria-label="订阅邮箱" required>
+        <button class="btn btn-primary" type="submit">订阅</button>
+      </form>
+      <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>plump丰满</h4>
+        <p>以营养、力量与审美陪伴女性养成自然丰盈的体态。我们相信，被认真照料的身体，会回馈以舒展与自信。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#philosophy">丰盈理念</a></li>
+          <li><a href="#nutrition">营养方案</a></li>
+          <li><a href="#training">力量训练</a></li>
+          <li><a href="#stories">真实故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>更多栏目</h4>
+        <ul>
+          <li><a href="#style">丰盈穿搭</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#subscribe">订阅周记</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于丰盈</h4>
+        <p>本站内容为健康生活方式分享，不构成医疗建议。如有特殊身体状况，请先咨询专业人士。</p>
+        <p>内容更新：2026年12月</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 plump丰满 · 保留所有权利</span>
+      <span>丰盈是一种被照料出来的自信</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "plump丰满",
+  "url": "https://www.example.com/plump-fengman",
+  "description": "plump丰满专注女性丰盈曲线美学，提供营养、力量训练与穿搭表达的完整方法。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "plump丰满",
+    "description": "围绕丰盈体态与自然审美的女性健康生活方式品牌。"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 860){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  /* 筛选 + 搜索 */
+  var tagBtns = document.querySelectorAll('.tag-btn');
+  var stories = document.querySelectorAll('#storyGrid .story');
+  var searchInput = document.getElementById('storySearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    stories.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var matchTag = activeFilter === 'all' || tags.indexOf(activeFilter) !== -1;
+      var matchText = q === '' || text.indexOf(q) !== -1 || tags.indexOf(q) !== -1;
+      var show = matchTag && matchText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  function bindLike(btnId, countId){
+    var btn = document.getElementById(btnId);
+    var count = document.getElementById(countId);
+    if(!btn || !count) return;
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      var n = parseInt(count.textContent, 10);
+      count.textContent = on ? n + 1 : n - 1;
+      showToast(on ? '已点赞，感谢你的共鸣' : '已取消点赞');
+    });
+  }
+  bindLike('likeBtn','likeCount');
+  bindLike('likeBtn2','likeCount2');
+
+  /* 收藏 */
+  function bindFav(btnId){
+    var btn = document.getElementById(btnId);
+    if(!btn) return;
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.innerHTML = on ? '<span aria-hidden="true">★</span> 已收藏' : '<span aria-hidden="true">☆</span> 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  }
+  bindFav('favBtn');
+  bindFav('favBtn2');
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){
+      copyBtn.classList.add('on');
+      copyBtn.innerHTML = '✓ 已复制';
+      showToast('链接已复制到剪贴板');
+      setTimeout(function(){
+        copyBtn.classList.remove('on');
+        copyBtn.innerHTML = '⧉ 复制链接';
+      }, 2000);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }catch(e){ showToast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.share){
+        navigator.share({ title: document.title, text: 'plump丰满：真实的丰盈体态记录', url: url })
+          .then(function(){ showToast('分享成功'); })
+          .catch(function(){});
+      } else {
+        showToast('可复制链接后分享给朋友：' + url);
+      }
+    });
+  }
+
+  /* 评论展开与发布 */
+  var commentToggle = document.getElementById('commentToggle');
+  var commentPanel = document.getElementById('commentPanel');
+  commentToggle.addEventListener('click', function(){
+    var open = commentPanel.classList.toggle('open');
+    commentToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    commentToggle.classList.toggle('on', open);
+  });
+  var commentForm = document.getElementById('commentForm');
+  commentForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var input = document.getElementById('commentInput');
+    var val = input.value.trim();
+    if(!val){ showToast('请先写下内容'); return; }
+    var item = document.createElement('div');
+    item.className = 'comment-item';
+    var b = document.createElement('b');
+    b.textContent = '我';
+    item.appendChild(b);
+    item.appendChild(document.createTextNode('：' + val));
+    commentForm.parentNode.insertBefore(item, commentForm);
+    input.value = '';
+    showToast('评论已发布');
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subscribeForm');
+  var subEmail = document.getElementById('subEmail');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      formMsg.textContent = '请输入有效的邮箱地址，例如 you@example.com';
+      formMsg.style.color = '#a33';
+      subEmail.focus();
+      return;
+    }
+    formMsg.style.color = '';
+    formMsg.textContent = '订阅成功，丰盈周记将发送至 ' + v;
+    showToast('订阅成功，请留意邮箱');
+    subEmail.value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
